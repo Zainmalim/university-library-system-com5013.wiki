@@ -8,4 +8,4 @@ All unit, boundary, and stress tests were executed via `python test_library.py`.
 | **3. >64-bit ISBN** | Insert and retrieve a 128-bit+ integer ISBN | Exact match returned without integer overflow | Exact match returned | PASS |
 | **4. Borrow, Return & Waitlist** | Test FIFO reservation ordering when copies reach 0 | First queued user (`u2`) is notified on return | `u2` notified first | PASS |
 | **5. Merge Sort** | Sort records by `title` and `year` | Alphabetical and chronological ordering | Verified exact order | PASS |
-| **6. 1,000,000 Items** | Stress test HashTable insertion and lookup at scale | Fast $O(1)$ average-case retrieval | 1,000,000 items inserted in 4.60s; lookup passed | PASS |
+| **6. 1,000,000 Items** | Stress test HashTable insertion and lookup at scale | Fast $O(1)$ average-case retrieval | 1,000,000 items inserted in 4.73s; lookup in 0.0075ms | PASS |
